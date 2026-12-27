@@ -1,0 +1,6 @@
+{
+  "name": "RouteLedger",
+  "description": "Offline-first odometer tracker, weekly petrol allowance ledger, WhatsApp security report formatter, Google Sheets exporter, and Google Drive backup app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

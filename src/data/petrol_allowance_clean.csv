@@ -1,0 +1,31 @@
+Date,Day,Starting_KM,Closing_KM,Daily_KM,Status,Note,Week_Claimed_Amount,Week_Paid_Date,Week_Paid,Week_Note
+2026-11-27,Friday,41210,41338,128,Working,Regular hub route,1890,2026-12-05,true,Settled via bank transfer
+2026-11-28,Saturday,41342,41469,127,Working,North zone deliveries,1890,2026-12-05,true,Settled via bank transfer
+2026-11-29,Sunday,,,0,SUNDAY,Weekly off,1890,2026-12-05,true,Settled via bank transfer
+2026-11-30,Monday,41471,41597,126,Working,East corridor + pickups,1890,2026-12-05,true,Settled via bank transfer
+2026-12-01,Tuesday,41600,41728,128,Working,Central market run,1890,2026-12-05,true,Settled via bank transfer
+2026-12-02,Wednesday,41732,41858,126,Working,Highway express loop,1890,2026-12-05,true,Settled via bank transfer
+2026-12-03,Thursday,41860,41986,126,Working,Cycle closing route,1890,2026-12-05,true,Settled via bank transfer
+2026-12-04,Friday,41990,42117,127,Working,Extended south route,1905,2026-12-12,true,Paid on schedule
+2026-12-05,Saturday,42122,42250,128,Working,Weekend bulk drop,1905,2026-12-12,true,Paid on schedule
+2026-12-06,Sunday,,,0,SUNDAY,Weekly off,1905,2026-12-12,true,Paid on schedule
+2026-12-07,Monday,42253,42379,126,Working,Standard beat,1905,2026-12-12,true,Paid on schedule
+2026-12-08,Tuesday,42381,42508,127,Working,West sector deliveries,1905,2026-12-12,true,Paid on schedule
+2026-12-09,Wednesday,,,0,BANDH,Local bandh closure,1905,2026-12-12,true,Paid on schedule
+2026-12-10,Thursday,42514,42640,126,Working,Double backlog route,1905,2026-12-12,true,Paid on schedule
+2026-12-11,Friday,42643,42771,128,Working,Hub transfer & drops,2000,2026-12-19,true,Approved full claim
+2026-12-12,Saturday,42774,42900,126,Working,Suburban loop,2000,2026-12-19,true,Approved full claim
+2026-12-13,Sunday,,,0,SUNDAY,Weekly off,2000,2026-12-19,true,Approved full claim
+2026-12-14,Monday,42902,43029,127,Working,Priority dispatch,2000,2026-12-19,true,Approved full claim
+2026-12-15,Tuesday,43030,43158,128,Working,Normal route,2000,2026-12-19,true,Approved full claim
+2026-12-16,Wednesday,43163,43289,126,Working,Market sector,2000,2026-12-19,true,Approved full claim
+2026-12-17,Thursday,43291,43417,126,Working,Closing beat,2000,2026-12-19,true,Approved full claim
+2026-12-18,Friday,43420,43548,128,Working,Main line deliveries,,,false,Pending weekly review
+2026-12-19,Saturday,43551,43679,128,Working,Weekend run,,,false,Pending weekly review
+2026-12-20,Sunday,,,0,SUNDAY,Weekly off,,,false,Pending weekly review
+2026-12-21,Monday,43682,43808,126,Working,Industrial belt,,,false,Pending weekly review
+2026-12-22,Tuesday,,,0,LEAVE,Personal leave,,,false,Pending weekly review
+2026-12-23,Wednesday,43810,43937,127,Working,Catch-up deliveries,,,false,Pending weekly review
+2026-12-24,Thursday,43943,44069,126,Working,Holiday eve run,,,false,Pending weekly review
+2026-12-25,Friday,44070,44198,128,Working,Morning hub pickup,,,false,Current cycle open
+2026-12-26,Saturday,44202,44329,127,Working,Outer ring route,,,false,Current cycle open
